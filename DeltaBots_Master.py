@@ -472,14 +472,13 @@ def Program_7(bot):
 def Program_8(bot):
     """ID 8 - Michael: Mission 6, 7, 11 and 12."""
     from Program8_Michael import Run
-
     Run(bot)
 
 
 def Program_9(bot):
-    """ID 9 - Spare. Set M = 10 to enable."""
-    pass  # Add route commands or import and call your member function.
-
+    """ID 9 - Michael: Mission 6, 7, 11 and 12."""
+    from Program8_Michael import Run
+    Run(bot)
 
 # ----- PROGRAM LOOKUP TABLE: TEAM MEMBERS EDIT OWNERS HERE -----
 # Position IS the displayed program ID, not an FLL mission number.
