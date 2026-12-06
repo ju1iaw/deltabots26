@@ -12,9 +12,11 @@ def Run(bot=None):
 	bot.Gyro_Move(distance=322, velocity=200)
 	bot.Attachment_Time(-1, 600, -553)
 	bot.Gyro_Move(distance=-130, velocity=300)
-	bot.Gyro_Turn(angle=33, velocity=200)
-	bot.Gyro_Move(distance=600, velocity=400)
-	bot.Attachment_Time(1, 800, -800)
+	bot.Attachment_Time(-1, 600, 1000)
+	bot.Gyro_Turn(angle=31, velocity=200)
+	bot.Gyro_Move(distance=585, velocity=400)
+	bot.Attachment_Time(1, 720, -900)
+	bot.Gyro_Move(distance=-800, velocity=1000)
 	bot.Stop_All(stop=Stop.COAST)
 
     
