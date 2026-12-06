@@ -32,7 +32,7 @@ def Run(bot=None):
     bot.Gyro_Move(direction=-49, distance=-190, velocity=200,time_ms=3000, wait=True)
     #bot.Attachment_Angle(-1, 100, velocity=300,stop=Stop.HOLD, wait=False)
     bot.Gyro_Move(direction=-13, distance=400, velocity=1000, wait=True)
-    bot.Gyro_Move(direction=-18, distance=360, velocity=1000, wait=True)
+    bot.Gyro_Move(direction=-17, distance=360, velocity=1000, wait=True)
 #    bot.Attachment_Angle(-1, -150, velocity=300,stop=Stop.HOLD, wait=False)
 #    bot.Wait(500)
     bot.Gyro_Move(direction=31, distance=700, velocity=900, wait=True)
