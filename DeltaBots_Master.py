@@ -471,7 +471,7 @@ def Program_7(bot):
 
 def Program_8(bot):
     """ID 8 - Michael: Mission 6, 7, 11 and 12."""
-    from Program8_Michael import Run
+    from Program9_Michael import Run
     Run(bot)
 
 
@@ -498,7 +498,7 @@ PROGRAMS = (
     (Program_6, "Justin", False),
     (Program_7, "Justin", False),
     (Program_8, "Michael", False),
-    (Program_9, "Robot_self_inspection", True),
+    (Program_9, "Robot_self_inspection", False),
 )
 
 
